@@ -109,8 +109,6 @@ a|
 | GBG.A213
 | Anders
 a|
-File Systems
-
 link:00._Course_Material/05./02._Slides/01._Ownership_and_File_Permissions.md[01. Ownership and File Permissions]
 
 link:00._Course_Material/05./02._Slides/02._Processes.md[02. Processes]
@@ -132,8 +130,6 @@ a|
 link:00._Course_Material/06./02._Slides/01._SSH.md[01. SSH]
 
 link:00._Course_Material/06./02._Slides/02._Networking_Tools.md[02. Networking Tools]
-
-SCP.
 
 link:00._Course_Material/06./02._Slides/03._tmux.md[03. tmux]
 a|
