@@ -127,11 +127,13 @@ link:00._Course_Material/05./01._Exercises/03._Bashcrawl.md[03. Bashcrawl]
 | GBG.A213
 | Anders
 a|
-link:00._Course_Material/06./02._Slides/01._SSH.md[01. SSH]
+link:00._Course_Material/06./02._Slides/01._Bash_Scripting.md[01. Bash Scripting]
 
-link:00._Course_Material/06./02._Slides/02._Networking_Tools.md[02. Networking Tools]
+link:00._Course_Material/06./02._Slides/02._SSH.md[02. SSH]
 
-link:00._Course_Material/06./02._Slides/03._tmux.md[03. tmux]
+link:00._Course_Material/06./02._Slides/03._Networking_Tools.md[03. Networking Tools]
+
+link:00._Course_Material/06./02._Slides/04._tmux.md[04. tmux]
 a|
 link:00._Course_Material/06./01._Exercises/01._Linux_Terminal_Exercises.md[01. Linux Terminal Exercises]
 
