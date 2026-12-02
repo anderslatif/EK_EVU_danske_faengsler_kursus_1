@@ -117,8 +117,6 @@ link:00._Course_Material/05./01._Exercises/01._User_Management.md[01. User Manag
 
 link:00._Course_Material/05./01._Exercises/02._Running_and_Killing_Processes.md[02. Running and Killing Processes]
 
-link:00._Course_Material/05./01._Exercises/03._Bashcrawl.md[03. Bashcrawl]
-
 // ------------------------------------------------------------------------------------------------------------------------------------------------
 
 | 6
@@ -136,6 +134,8 @@ link:00._Course_Material/06./02._Slides/03._Networking_Tools.md[03. Networking T
 link:00._Course_Material/06./02._Slides/04._tmux.md[04. tmux]
 a|
 link:00._Course_Material/06./01._Exercises/01._Linux_Terminal_Exercises.md[01. Linux Terminal Exercises]
+
+link:00._Course_Material/06./01._Exercises/02._Bashcrawl.md[02. Bashcrawl]
 
 
 // ------------------------------------------------------------------------------------------------------------------------------------------------
